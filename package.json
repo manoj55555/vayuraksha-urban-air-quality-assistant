@@ -1,0 +1,1 @@
+{"description":"VayuRaksha — GenAI-powered Urban Air Quality Assistant for PromptWars Virtual Challenge 06","license":"MIT","name":"vayuraksha-urban-air-quality-assistant","private":true,"scripts":{"start":"python3 -m http.server 8000","test":"node tests/aqi.test.js"},"version":"2.0.0"}

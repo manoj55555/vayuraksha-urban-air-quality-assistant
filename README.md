@@ -16,10 +16,10 @@ VayuRaksha helps urban families handle winter smog with practical, actionable gu
 Winter smog in Indian cities is driven by PM2.5 — particles that cross from lungs into blood. Kids and the elderly inhale a higher dose and are hurt first. Most AQI apps show a number; VayuRaksha turns that number into a daily family routine.
 
 ## Tech
-Single-file static web app (`index.html`, vanilla HTML/CSS/JS). Data: Open-Meteo Air Quality API. Guidance aligned to CPCB / US EPA AQI category health advice. No build step, no tracking, no login.
+Static web app with a modular structure: `index.html` (semantic, accessible markup), `styles.css`, `app.js` (UI + fetch), and `lib/aqi.js` — pure, unit-tested AQI logic shared by the app and the test suite. Data: Open-Meteo Air Quality API. Guidance aligned to CPCB / US EPA AQI category health advice. No build step, no tracking, no login.
 
 ## Run it
-Open `index.html` in any browser, or visit the live deployment linked in this repository.
+Open `index.html` in any browser, or run `npm start`, or visit the live deployment linked in this repository. Run the test suite with `npm test` (30+ checks: AQI bands, ventilation-window logic, XSS escaping, accessibility and CSP structure checks).
 
 ## Disclaimer
 General information only, not medical advice. People with respiratory illness should follow their doctor's plan.
